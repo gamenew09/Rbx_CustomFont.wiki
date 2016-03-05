@@ -68,6 +68,8 @@ As I just mentioned above sprite text objects are custom userdata. That means th
 
 - :Destroy()
   - Simply put the only difference is that this will remove both the object and the wrapped data.
+- :CharData(index)
+  - Gets Character data for index, so you can set color and other properties separately from the `TextColor3` property.
 - :ClearAllChildren()
   - Since the lettering in the text is made up of multiple sprites and the custom properties are children of the text object, using the normal method would clear the text as well. This removes all children unrelated to the custom object.
 - :GetChildren()
